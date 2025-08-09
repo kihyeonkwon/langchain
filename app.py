@@ -7,8 +7,7 @@ from langchain_core.runnables import RunnablePassthrough
 from langchain_core.output_parsers import StrOutputParser
 import os
 
-os.environ["OPENAI_API_KEY"] = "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"
-
+#apikey
 
 # ... app = Flask(__name__) 및 DB 설정 ...
 app = Flask(__name__)
